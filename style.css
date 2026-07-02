@@ -1,0 +1,286 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+.main {
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1f1f1f, #2d2d2d);
+}
+
+.wether-app {
+  width: 100%;
+  max-width: 40rem;
+  padding: 2rem;
+  border-radius: 1.6rem;
+  background: linear-gradient(135deg, #00b4db, #0083b0);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* ==========================
+   INPUT SECTION
+========================== */
+
+.input-section {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  height: 4.6rem;
+  padding: 0 2rem;
+  border: none;
+  border-radius: 3.2rem;
+  font-size: 1.6rem;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+}
+
+.input::placeholder {
+  color: #777;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.search-button {
+  width: 4.6rem;
+  height: 4.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.search-button:hover {
+  background: #f2f2f2;
+  transform: scale(1.05);
+}
+
+.search-button:active {
+  transform: scale(0.95);
+}
+
+.search-img {
+  width: 1.3rem;
+}
+
+/* ==========================
+   RESULT SECTION
+========================== */
+
+.result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+.weather-img {
+  width: 100%;
+  max-width: 12rem;
+}
+
+.degree-text {
+  font-size: 6.4rem;
+  font-weight: 500;
+}
+
+.location-name {
+  font-size: 3.2rem;
+  font-weight: 400;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* ==========================
+   INFO SECTION
+========================== */
+
+.last-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-inline: 2rem;
+}
+
+.section-left-right {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 1rem;
+  align-items: center;
+}
+
+.info-img {
+  width: 3.2rem;
+}
+
+.info-num {
+  font-size: 2.4rem;
+  font-weight: 400;
+}
+
+.info-text {
+  grid-column: 2;
+  margin-top: -8px;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ==========================
+   HIDDEN SECTIONS
+========================== */
+
+.information {
+  display: none;
+  padding-top: 3rem;
+}
+
+.error {
+  display: none;
+  margin-top: 1.6rem;
+  margin-left: 1rem;
+  color: #ffe082;
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+/* ==========================
+   TABLETS
+========================== */
+
+@media (max-width: 768px) {
+  html {
+    font-size: 56.25%;
+  }
+
+  .wether-app {
+    max-width: 36rem;
+    padding: 2rem;
+  }
+
+  .degree-text {
+    font-size: 5.8rem;
+  }
+
+  .location-name {
+    font-size: 2.8rem;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 480px) {
+  html {
+    font-size: 50%;
+  }
+
+  .main {
+    padding: 1.5rem;
+  }
+
+  .wether-app {
+    max-width: 100%;
+    padding: 2rem 1.5rem;
+  }
+
+  .weather-img {
+    max-width: 10rem;
+  }
+
+  .degree-text {
+    font-size: 5rem;
+  }
+
+  .location-name {
+    font-size: 2.6rem;
+  }
+
+  .last-section {
+    padding-inline: 0;
+    gap: 1.5rem;
+  }
+
+  .info-img {
+    width: 2.8rem;
+  }
+
+  .info-num {
+    font-size: 2rem;
+  }
+
+  .info-text {
+    font-size: 1.1rem;
+  }
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width: 360px) {
+  html {
+    font-size: 45%;
+  }
+
+  .input-section {
+    gap: 1rem;
+  }
+
+  .search-button {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .input {
+    height: 4rem;
+  }
+
+  .weather-img {
+    max-width: 9rem;
+  }
+
+  .degree-text {
+    font-size: 4.5rem;
+  }
+
+  .location-name {
+    font-size: 2.2rem;
+  }
+
+  .last-section {
+    gap: 1rem;
+  }
+
+  .info-num {
+    font-size: 1.8rem;
+  }
+}
